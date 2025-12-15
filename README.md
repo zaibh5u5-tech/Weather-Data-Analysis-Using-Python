@@ -1,0 +1,1 @@
+Weather Conditions Data Analysis is a Python-based exploratory data analysis project that examines weather patterns using Pandas, Matplotlib, and Seaborn.The project analyzes relationships between temperature, humidity, wind speed, visibility, and weather conditions through statistical analysis and visualizations.
